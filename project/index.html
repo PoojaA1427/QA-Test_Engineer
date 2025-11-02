@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatile" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Personal Portfolio Website</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://kit.fontawesome.com/0633accb2d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="header">
+    <div clas="container">
+        <nav>
+            <img src="images/logo.png" class="logo">
+            <ul id="sidemenu">
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Academic Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#other">Design Hobbies</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text">
+        <h1>Hi, this is <span>Pooja</span><br>thanks for visiting!</h1>
+        <li>I'm a Test Engineer at Wipro Technologies,</li>
+        <li>building expertise in QA Automation to deliver</li>
+        high-quality and reliable software solutions.</p> 
+        </div>
+    </div>
+</div>
+<!-------about-->
+<div id="about">
+    <div class="container">
+        <div class="row">
+        <div class="about-col-1">
+            <img src="images/use.jpg">
+        </div>
+        <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>I’m currently working as a Test Engineer at Wipro Technologies in the Implementation & Setup team, 
+                where I handle the end-to-end setup, configuration, and testing for new client implementations 
+                in the healthcare domain.Alongside my project responsibilities, I’m effectively learning and 
+                developing skills in Automation Testing, focusing on Selenium, Postman, Cucumber, and Jenkins 
+                to strengthen my expertise and enhance test efficiency through automation.</p>
+
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('Wipro Experience')">Wipro Experience</p>
+                <p class="tab-links" onclick="opentab('Automation Exposure & Certifications')">Automation Exposure & Certifications</p>
+                <p class="tab-links" onclick="opentab('Education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="Wipro Experience">
+            <ul>
+                <div class="experience-section">
+                    
+                    <p>
+                        My work focuses on configuring <b>client-specific benefits</b> and ensuring seamless functionality across environments — 
+                        from <b>WCA Beta</b> to <b>Production</b>.
+                    </p>
+                    <p>
+                        As part of the <b>legacy setup process</b>, I perform configurations in <b>HRO Workbench</b> and <b>ATE</b>, create setups in 
+                        the <b>B database</b>, migrate them through <b>C (Integration)</b> and <b>Z (Staging)</b> databases, and ensure smooth 
+                        <b>Production migration</b>. I also handle <b>critical Accounting Setups</b> and <b>Routing Configurations</b> to maintain precise 
+                        <b>financial and transactional accuracy</b>.
+                    </p>
+                    <p>
+                        Each stage involves <b>Unit, Integration, and Regression testing</b> to guarantee flawless functionality before go-live. 
+                        I also perform <b>SSO and mobile testing</b> for the <b>Smart Choice mobile app</b>.
+                    </p>
+                    <p>
+                        I handle <b>backend data validation</b> using <b>AQT (Advanced Query Tool)</b> and <b>SQL</b>, and utilize <b>Mainframe</b> 
+                        to create flat files and trigger jobs that process live participant data. My testing activities are supported through 
+                        <b>GUI TBA</b>, <b>Liferay</b>, and <b>UCE setups</b> to verify end-user website experiences.
+                    </p>
+                    <p>
+                        I manage <b>requirements in JAMA</b>, <b>defects in JIRA</b>, and maintain detailed <b>testing and demo documentation</b> for 
+                        all project phases, validating configurations through <b>GitHub repositories</b>.
+                    </p>
+                    <p>
+                        I’ve successfully led several <b>client demo sessions</b>, ensuring smooth production launches with <b>zero escalations</b> 
+                        and consistently high client satisfaction.
+                    </p>
+                    <p><b>Best known for turning complex client requirements into seamless production setups.</b></p>
+                </div>
+            </ul>
+        </div>
+        <div 
+        </div>
+        <div class="tab-contents" id="Automation Exposure & Certifications">
+            <ul>
+                <p class="sub-lead">Building automation skills to complement strong manual testing — focusing on frameworks, scripting, and CI/CD integration.</p>
+
+      <div class="grid">
+        <!-- Certifications column -->
+        <div class="cert-column">
+          <h4 class="mini-title">Udemy Certifications</h4>
+          <ul class="cert-list">
+            <li class="cert-item">
+              <strong>Selenium WebDriver with C# for Beginners</strong>
+              <div class="cert-meta">Udemy — Core UI automation using Selenium with C#</div>
+            </li>
+
+            <li class="cert-item">
+              <strong>Postman API Testing Complete Guide</strong>
+              <div class="cert-meta">Udemy — REST API testing, collections, and automation basics</div>
+            </li>
+
+            <li class="cert-item">
+              <strong>Cucumber BDD with Selenium & Java</strong>
+              <div class="cert-meta">Udemy — BDD workflows and Gherkin syntax for structured testing</div>
+            </li>
+
+            <li class="cert-item">
+              <strong>Jenkins CI/CD Integration for Testers</strong>
+              <div class="cert-meta">Udemy — Test execution and pipeline automation with Jenkins</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Automation exposure points column -->
+        <div class="expo-column">
+          <h4 class="mini-title">Automation Exposure (Highlights)</h4>
+          <ul class="automation-points">
+            <li>Understanding of <strong>Selenium WebDriver (C#)</strong> for UI automation.</li>
+            <li>Knowledge of <strong>API testing</strong> and automation concepts using <strong>Postman</strong>.</li>
+            <li>Learning <strong>BDD frameworks</strong> using <strong>Cucumber</strong> and writing test scenarios in <strong>Gherkin</strong>.</li>
+            <li>Basic exposure to <strong>CI/CD integration</strong> with <strong>Jenkins</strong> for automated test runs.</li>
+            <li>Familiar with <strong>Git & GitHub</strong> for version control and managing test repositories.</li>
+            <li>Exploring <strong>test automation framework design</strong> and reusable test structures.</li>
+          </ul>
+
+          <p class="goal-line">Goal: Transition from manual testing to QA automation and build scalable, maintainable test solutions.</p>
+            </ul>
+        </div>
+        <div class="tab-contents" id="Education">
+            <ul>
+                <!-- College -->
+      <div class="edu-block">
+        <h4 class="mini-title">🎓 Bachelor of Engineering</h4>
+        <p><strong>Saveetha Engineering College</strong>, Chennai (08/2019 - 03/2023)</p>
+        <p><b>Branch:</b> Biomedical Engineering &nbsp;|&nbsp; <b>CGPA:</b> 8.39</p>
+
+      </div>
+
+      <!-- Cognizant Training Program -->
+      <div class="edu-block">
+        <h4 class="mini-title">💼 Cognizant Training Program</h4>
+        <p>Trained in the fundamentals of <b>C#</b> and <b>SQL</b>, gaining a solid understanding of <b>Object-Oriented Programming</b> and <b>software development concepts</b>.</p>
+      </div>
+
+      <!-- Academic Certifications -->
+      <div class="edu-block">
+        <h4 class="mini-title">📜 Academic Certifications</h4>
+        <ul class="cert-list">
+          <li><strong>Fundamentals of Artificial Intelligence</strong> – NPTEL</li>
+          <li><strong>SQL (Advanced)</strong> – HackerRank</li>
+          <li><strong>C# (Basic)</strong> – HackerRank</li>
+          <li><strong>Virtual Reality / Augmented Reality App Development</strong> – TechXR Innovation</li>
+        </ul>
+      </div>
+
+      <!-- Academic Project -->
+      <div class="edu-block">
+        <h4 class="mini-title">💡 Academic Project</h4>
+        <p>Created an <b>AR/VR application</b> using interactive design principles to enhance learning experiences through immersive technology.</p>
+            </ul>
+        </div>
+     </div>
+ </div>
+</div>
+</div>
+
+<!-- Academic Project -->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">Academic Project</h1>
+        <div class="projects-list">
+            <div>
+                <i class="fa-solid fa-gamepad"></i>
+                <h2>C# Game Development</h2>
+                <p>Developing a coin collecting game utilizing Unity software with C# script.</p>
+                <a href="https://youtu.be/-0JZQZp_ua4?si=i-d7ZGF4NYYH-y9I" target="_blank">Learn more..</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Augumented Reality App</h2>
+                <p>Creating 3D model of human organs with overlaying the scence in the device camera lens with virtual content.</p>
+                <a href="https://youtu.be/ntbeeEtdloo?si=apsO06-6bkLZM_zW" target="_blank">Learn more..</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-vr-cardboard"></i>
+                <h2>Virtual Reality App</h2>
+                <p>Creafting captivating museum tours, seamlessly merging technology and art to deliver immersive experience.</p>
+                <a href="https://youtu.be/Qxy13zUkOsI?si=XQ4tEF5Jie8kO7JD" target="_blank">Learn more..</a>
+            </div>
+            <div>
+                <i class="fa-brands fa-snapchat"></i>
+                <h2>AR Gaming Experience</h2>
+                <p>Crafting Unity3D-powered Augumented Reality Game with intuitive UI controls, offering kids an immersive gaming experience.</p>
+                <a href="https://youtu.be/jtB-zNcEIkQ?si=W8dE0ZwZ29_I7AKW" target="_blank">Learn more..</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Design Hobbies -->
+<div id="other">
+    <div class="container">
+        <h1 class="sub-title">Design Hobbies</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/apple.jpg">
+                <div class="layer">
+                    <h3>Product Manipulation</h3>
+                    <p>Apple Bliss: Nature's Freshness in Every Drop..!</p>
+                    <a href="https://www.canva.com/design/DAGMJaRCB9Y/WTzU37l3DZG4wjoliCFozQ/view?utm_content=DAGMJaRCB9Y&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/VR.jpg">
+                <div class="layer">
+                    <h3>Product Manipulation</h3>
+                    <p>Transform Your Living Room Into a Thrilling Jungle With Gear VR</p>
+                    <a href="https://www.canva.com/design/DAGMzUMl9EQ/ujjdbFkXarJvZyKv3U9Y7Q/view?utm_content=DAGMzUMl9EQ&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/Travel.jpg">
+                <div class="layer">
+                    <h3>Advertising Poster</h3>
+                    <p>Escape to the wild : Find Your Peace In Nature</p>
+                    <a href="https://www.canva.com/design/DAGNvwUc8_I/D36iIuTVaiAJ-J9mKyUzUQ/view?utm_content=DAGNvwUc8_I&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/orange.jpg">
+                <div class="layer">
+                    <h3>Product Manipulation</h3>
+                    <p>Experience the Burst of Freshness with Every Sip of Orange Juice!</p>
+                    <a href="https://www.canva.com/design/DAGMzlznfZE/YMSEzw4SPDxOUrvPcFUiPA/view?utm_content=DAGMzlznfZE&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <div class="work">
+                <img src="images/chilly.jpg">
+                <div class="layer">
+                    <h3>Product Manipulation</h3>
+                    <p>Ignite Your Taste Buds: The Ultimate Hot Sauce Experience</p>
+                    <a href="https://www.canva.com/design/DAGM3dqezhI/dHCEg_QsuwYvwNlQn9yWag/view?utm_content=DAGM3dqezhI&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+        </div>
+        <div class="work">
+            <img src="images/isolate.jpg">
+            <div class="layer">
+                <h3>Travel & Tourism Poster</h3>
+                <p>Escape the Noise, Find Your Peace</p>
+                <a href="https://www.canva.com/design/DAGNzdCTaE0/Il8CNCfDQJPyktM60IpXWg/view?utm_content=DAGNzdCTaE0&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+        <div class="work">
+            <img src="images/insta.jpg">
+            <div class="layer">
+                <h3>Social Media Post</h3>
+                <p> Explore with Trekwise</p>
+                <a href="https://www.canva.com/design/DAGNzb7HdKw/nCzY6tBLilNMcl74rvbgVQ/view?utm_content=DAGNzb7HdKw&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+        <div class="work">
+            <img src="images/cafe.jpg">
+            <div class="layer">
+                <h3>Social Media Poster</h3>
+                <p>Golden Moments: Nescafe Gold Blend's Rich Aroma</p>
+                <a href="https://www.canva.com/design/DAGM3jD0EBk/Jj4DoHRrJB8IGlfgf7t9TQ/view?utm_content=DAGM3jD0EBk&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+        <div class="work">
+            <img src="images/food delivery.jpg">
+            <div class="layer">
+                <h3>Mobile App UI Design</h3>
+                <p>QuickBite: Savor Every Click</p>
+                <a href="https://www.canva.com/design/DAGM9xxY8R8/Q__nr0KH4EEeNStkcXwNMA/view?utm_content=DAGM9xxY8R8&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+        <div class="work">
+            <img src="images/Jimmicho.jpg">
+            <div class="layer">
+                <h3>UI & UX Design for Website</h3>
+                <p>Glamour Steps: Luxury Footwear Redefined</p>
+                <a href="https://www.canva.com/design/DAGM94HaC-c/Bl3P7yst7G76OkW8DH-Cxw/view?utm_content=DAGM94HaC-c&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+        <div class="work">
+            <img src="images/bella.jpg">
+            <div class="layer">
+                <h3>UI/UX Design for a Cosmetic Website</h3>
+                <p>Bella Glam, a natural cosmetic line, is visually represented with earthy colors in Figma to emphasize its all-natural ingredients.</p>
+                <a href="https://www.canva.com/design/DAGM9phoarw/rMDIP4GX-S1k_vBwGLk40g/view?utm_content=DAGM9phoarw&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+        
+</div>
+<!-----------------contact-->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-envelope"></i> poojaanbuselvi27@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i> 9360466330</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    <a href=""><i class="fa-brands fa-figma"></i></a>
+                    <a href=""><i class="fa-brands fa-square-behance"></i></a>
+                    <a href=""><i class="fa-brands fa-unity"></i></a>
+                </div>
+                <a href="images/Test_Engineer.pdf" download class="btn btn2">Download Resume</a>
+            </div>
+            <div class="contact-right"></div>
+            <form name="submit-to-google-sheet">
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="Email" placeholder="Your Email" required>
+                <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+        </div>
+    </div>
+    
+</div>
+<div class="copyright">
+    <p>Copyright. made with <i class="fa-solid fa-heart"></i> by Pooja A</p>
+</div>
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+</script>
+
+<script>
+
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemenu.style.right = "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+
+
+</script>
+<script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbxWfxnb5BgOUAhBIyDvrN_9AI9_9QTSoNPJZ5f4SE-nyARDDBllIAzJcx3hodL8XI0c/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById("msg")
+  
+    form.addEventListener('submit', e => {
+      e.preventDefault()
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => {
+            msg.innerHTML = "Message sent successfully"
+            setTimeout(function(){
+                msg.innerHTML = ""
+            },5000)
+            form.reset()
+        })
+        .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+</body>
+</html>
+
+<!----------
